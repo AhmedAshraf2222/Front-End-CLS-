@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form id="userForm">
+        <div>
+            <label>Username:</label>
+            <input type="text" id="username" required>
+            <span class="error" id="usernameError" style="color: red;"></span>
+        </div>
+        <div>
+            <label>Age:</label>
+            <input type="number" id="age" required>
+            <span class="error" id="ageError" style="color: red;"></span>
+        </div>
+        <div>
+            <label>Email:</label>
+            <input type="email" id="email" required>
+            <span class="error" id="emailError" style="color: red;"></span>
+        </div>
+        <div>
+            <label></label>
+            <input type="submit" value="Add" id="addBtn">
+            <input type="button" value="Clear" id="clearBtn">
+        </div>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Username</th>
+                <th>Age</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="userData">
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+
+</html>

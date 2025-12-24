@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="50%" height="200px" align="center">
+        <thead style="background-color: aqua;">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr bgcolor="gray">
+                <td width="200" ><font color="blue">John</font></td>
+                <td width="200" align="center">25</td>
+                <td width="200" rowspan="2" >marged Rows</td>
+            </tr>
+            <tr bgcolor="gray">
+                <td colspan="2" align="center">Marged Columns</td>
+            </tr>
+            <tr bgcolor="gray">
+                <td width="200"><font color="green">jane</font></td>
+                <td width="200" align="center">30</td>
+                <td width="200">
+                    <table border="1" width="100%" height="50%" bgcolor="yellow">
+                        <tr align="center">
+                            <td>Nested Table</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr >
+                <td width="200">John Doe</td>
+                <td width="200" align="center">25</td>
+                <td width="200" align="right">
+                    This is a very long text that should not wrap to the next line.
+                </td>
+            </tr>
+        </tbody>
+        <tfoot>
+        </tfoot>
+        
+    </table>
+       
+</body>
+</html>

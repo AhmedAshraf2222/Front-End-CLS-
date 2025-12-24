@@ -1,0 +1,33 @@
+  body {
+      font-family: Arial;
+  }
+
+  table {
+      margin: 50px auto;
+      border: 2px solid #000000;
+      background-color: #00a2ff;
+      padding: 10px;
+  }
+
+  input[type="text"] {
+      width: 98%;
+      height: 40px;
+      font-size: 18px;
+      text-align: right;
+  }
+
+  input[type="button"] {
+      width: 60px;
+      height: 40px;
+      font-size: 16px;
+      margin: 2px;
+      cursor: pointer;
+  }
+
+  .title {
+      text-align: center;
+      font-weight: bold;
+      background-color: #555;
+      color: white;
+      padding: 5px;
+  }

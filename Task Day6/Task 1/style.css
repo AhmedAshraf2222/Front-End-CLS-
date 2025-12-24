@@ -1,0 +1,10 @@
+.clone-container {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.cloned {
+    width: 100px;
+    height: 150px;
+    background-color: tomato;
+}
